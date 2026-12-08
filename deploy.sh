@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Build and publish dist/ to the gh-pages branch of lowrideliferadio/ashen-crypt-3d.
-# Needs explicit approval first: it creates a PUBLIC repo and publishes the game assets.
+# Approved by Ernie: creates the PUBLIC repo and publishes the packed game assets.
 set -euo pipefail
 cd "$(dirname "$0")"
 npx vite build
